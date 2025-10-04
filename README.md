@@ -6,7 +6,7 @@ O **SmartGate MQTT** é um sistema embarcado de controle de acesso inteligente d
 
 ## Vídeo de Demonstração
 
-[Assista à demonstração do SmartGate MQTT](https://drive.google.com/file/d/1-Eo-eUEAC_75lqYn9iqdvpu7PxwAeI3g/view?usp=sharing)
+[Assista à demonstração do SmartGate MQTT](https://drive.google.com/file/d/1Kb3PmI4dEGCrz2omozqAIXsqVoikcDid/view?usp=sharing)
 
 ---
 
